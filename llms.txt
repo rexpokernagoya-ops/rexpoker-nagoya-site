@@ -25,6 +25,7 @@
 
 ## ページ
 - [トップ](https://rexpoker-nagoya.com/): 店舗情報・料金・よくある質問
+- [English](https://rexpoker-nagoya.com/en/): 外国人のお客様向けの英語ページ（English page for international visitors）
 - [はじめてのポーカー講習](https://rexpoker-nagoya.com/beginner/): 初心者講習の内容と流れ
 - [名古屋でポーカーを始めるなら](https://rexpoker-nagoya.com/nagoya-poker/): 名古屋でのポーカーの始め方
 - [ひとりで行く方へ](https://rexpoker-nagoya.com/solo/): おひとりさまの来店ガイド
